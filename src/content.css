@@ -1,0 +1,28 @@
+/* Applied by content.js through data-gcx-style, on its copies and on Google's own elements.
+   !important: these must win over Google's inline styles and class rules. */
+
+/* Hours on the previous or next day in that zone. */
+[data-gcx-style="off-day"] { opacity: 0.4 !important; }
+
+/* Line between our columns and Google's. A shadow, not a border: it takes no width, so the zone-name cells stay
+   aligned with the columns. Derived from the text color so it works in light and dark theme. */
+[data-gcx-style="edge"] { box-shadow: inset -1px 0 0 color-mix(in srgb, currentColor 30%, transparent) !important; }
+
+[data-gcx-style="collapsed"] { width: 0 !important; min-width: 0 !important; overflow: hidden !important; }
+
+[data-gcx-style="hidden"] { display: none !important; }
+
+/* Zone name reading bottom to top, growing up into the empty header space above the name row.
+   Explicit height: an absolutely placed vertical text otherwise gets the 20px row height as its length. */
+[data-gcx-style="vertical"] {
+  writing-mode: vertical-rl !important;
+  transform: rotate(180deg) !important;
+  position: absolute !important;
+  right: 0 !important;
+  bottom: 6px !important;
+  height: max-content !important;
+  max-height: 94px !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
