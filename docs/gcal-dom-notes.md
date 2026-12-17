@@ -26,6 +26,3 @@ Each zone set in Calendar (1–3) has three parts. They're laid out left to righ
 ## Views
 - Hour column present: day, week, 4 days, custom days.
 - No hour column: month, year, schedule (`/r/month`, `/r/year`, `/r/agenda`). No warning is logged there.
-
-## Not yet inspected
-- Dark theme.
