@@ -41,5 +41,10 @@ node --test
 ```
 These cover the time calculations, settings handling, main-zone detection and the styling of Google's columns. The rest of the on-page part is checked by hand in Calendar.
 
+## Publishing
+1. Raise `version` in `manifest.json`. The Chrome Web Store rejects an upload whose version it already has.
+2. Run `scripts/package.sh`. It runs the tests, stops if any fail, and writes `dist/multi-tz-<version>.zip`.
+3. Upload that ZIP in the Chrome Web Store Developer Dashboard. The store signs it, so no `.crx` is needed.
+
 ## License
 Copyright 2026 Multi-TZ contributors. Licensed under the Apache License 2.0; see `LICENSE`.
