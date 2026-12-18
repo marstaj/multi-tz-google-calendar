@@ -44,7 +44,10 @@ Google Calendar is a trademark of Google LLC. Use of this trademark is subject t
 - Store icon: `icons/icon128.png` (from the ZIP).
 - Screenshots: `store/screenshots/*.png`, 1280×800, up to 5. Taken from a calendar holding only the made-up meetings in `store/demo-events.ics`, so no real events appear.
 - Small promo tile: `store/promo-tile-440x280.png`.
-- Marquee promo tile and video: none.
+- Marquee promo tile: `store/marquee-tile-1400x560.png`.
+- Video: none.
+
+**Official URL:** leave empty. It only accepts a site verified in Google Search Console, which github.com can't be.
 
 **Homepage URL:** https://github.com/marstaj/multi-tz-google-calendar
 
